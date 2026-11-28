@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-replacement-choices.mjs"
       - ".github/workflows/shivagpt-replacement-choices.yml"
-  schedule:
-    - cron: "27 7 * * 2"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-replacement-choices

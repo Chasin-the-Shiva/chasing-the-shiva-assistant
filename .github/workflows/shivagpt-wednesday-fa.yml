@@ -7,10 +7,6 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/shivagpt-wednesday-fa.yml"
-  schedule:
-    - cron: "30 7 * * 3"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-wednesday-fa

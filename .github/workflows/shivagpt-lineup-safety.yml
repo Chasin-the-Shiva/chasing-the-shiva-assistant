@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-lineup-safety.mjs"
       - ".github/workflows/shivagpt-lineup-safety.yml"
-  schedule:
-    - cron: "40 8 * * 4,5,6,0"
-      timezone: "America/New_York"
-permissions:
   contents: write
 jobs:
   verify:

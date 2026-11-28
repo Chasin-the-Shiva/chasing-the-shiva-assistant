@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-acquisition-gates.mjs"
       - ".github/workflows/shivagpt-acquisition-gates.yml"
-  schedule:
-    - cron: "20 7 * * 2"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-acquisition-gates

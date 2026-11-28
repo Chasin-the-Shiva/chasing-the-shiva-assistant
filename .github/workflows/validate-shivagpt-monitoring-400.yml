@@ -1,9 +1,6 @@
 name: ShivaGPT 400-Player Monitor
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "55 * * * *"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-monitoring-400

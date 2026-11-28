@@ -6,9 +6,6 @@ on:
     paths:
       - "scripts/collect-nfl-news.py"
       - ".github/workflows/collect-shivagpt-nfl-news.yml"
-  schedule:
-    - cron: "22 * * * *"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-nfl-news

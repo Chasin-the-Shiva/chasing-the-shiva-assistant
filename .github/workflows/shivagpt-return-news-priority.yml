@@ -6,9 +6,6 @@ on:
     paths:
       - "scripts/build-return-news-priority.mjs"
       - ".github/workflows/shivagpt-return-news-priority.yml"
-  schedule:
-    - cron: "39 * * * *"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-return-news-priority

@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-trade-keeper-baseline.mjs"
       - ".github/workflows/shivagpt-keeper-trade-baseline.yml"
-  schedule:
-    - cron: "5 8 * * 2"
-      timezone: "America/New_York"
-permissions:
   contents: write
 jobs:
   assess:

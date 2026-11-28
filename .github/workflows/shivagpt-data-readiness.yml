@@ -6,9 +6,6 @@ on:
     paths:
       - "scripts/shivagpt-preflight.mjs"
       - ".github/workflows/shivagpt-data-readiness.yml"
-  schedule:
-    - cron: "12 * * * *"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-data-readiness

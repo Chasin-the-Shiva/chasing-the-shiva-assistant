@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-weekly-acquisition-decision.mjs"
       - ".github/workflows/shivagpt-weekly-acquisition-decision.yml"
-  schedule:
-    - cron: "34 7 * * 2"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-weekly-acquisition-decision

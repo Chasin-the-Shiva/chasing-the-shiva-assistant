@@ -6,9 +6,6 @@ on:
     paths:
       - "scripts/build-injury-radar.mjs"
       - ".github/workflows/validate-shivagpt-injury.yml"
-  schedule:
-    - cron: "30 * * * *"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-injury-radar

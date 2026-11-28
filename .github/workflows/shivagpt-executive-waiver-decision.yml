@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/build-weekly-executive-decisions.mjs"
       - ".github/workflows/shivagpt-executive-waiver-decision.yml"
-  schedule:
-    - cron: "42 7 * * 2"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-executive-waiver-decision

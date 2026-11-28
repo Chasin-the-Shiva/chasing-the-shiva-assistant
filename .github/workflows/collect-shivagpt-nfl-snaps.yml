@@ -6,10 +6,6 @@ on:
     paths:
       - "scripts/collect-nfl-snaps.py"
       - ".github/workflows/collect-shivagpt-nfl-snaps.yml"
-  schedule:
-    - cron: "11 6 * * *"
-      timezone: "America/New_York"
-permissions:
   contents: write
 concurrency:
   group: shivagpt-nfl-snaps
